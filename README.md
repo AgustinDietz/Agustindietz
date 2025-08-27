@@ -1,16 +1,24 @@
-## Hi there 👋
+# ¡Hola! 👋 Soy Agustín  
 
-<!--
-**AgustinDietz/Agustindietz** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💻 Estudiante de **Análisis de Sistemas**  
+🚀 Apasionado por el desarrollo de software y la automatización  
+🌱 Actualmente aprendiendo **Python, Java y JavaScript**  
+📊 Interesado en **bases de datos, programación orientada a objetos y diseño de software**  
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🔧 Tecnologías que estoy aprendiendo
+- Programación en **Python**, **Java** y **JavaScript**  
+- Modelado de **bases de datos SQL**  
+- Git y GitHub para control de versiones  
+- Fundamentos de **ciberseguridad y hacking ético**  
+
+---
+
+## ✨ Un poco más sobre mí
+Me gusta aprender paso a paso, crear proyectos prácticos y mejorar cada día como futuro profesional en IT.  
+Este perfil será mi espacio para mostrar mis prácticas, proyectos y avances durante mi formación.  
+
+---
+
+⭐ *Gracias por visitar mi perfil, pronto habrá más proyectos compartidos.*  
